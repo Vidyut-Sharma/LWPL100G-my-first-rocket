@@ -1,0 +1,6 @@
+Warnings,Name,Configuration,Velocity off rod (m/s),Apogee (m),Velocity at deployment (m/s),Optimum delay (s),Max. velocity (m/s),Max. acceleration (m/s²),Time to apogee (s),Flight time (s),Ground hit velocity (m/s)
+"Recovery device deployment at high speed (25.5 m/s):  ""Parachute, 15 in., polyethylene, 0.3 mil, 6 lines""",Simulation 1,[E12-4],11.666,168.309,25.524,4.421,48.402,78.653,6.861,26.439,7.999
+"Recovery device deployment at high speed (25.9 m/s):  ""Parachute, 15 in., polyethylene, 0.3 mil, 6 lines""",Simulation 3,[E12-4],11.666,167.21,25.913,4.4,48.377,78.66,6.84,26.225,8.002
+,Simulation 5,[E12-4],12.241,199.268,15.962,4.85,55.249,87.208,7.29,32.527,8.655
+,Simulation 6,[E12-4],12.239,201.984,12.633,4.892,54.845,87.199,7.332,34.846,7.586
+,Simulation 7,[E12-4],12.239,202.082,12.611,4.895,54.856,87.202,7.335,34.863,7.629
